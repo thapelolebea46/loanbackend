@@ -4,7 +4,7 @@ const userSchema = new mongoose.Schema({
   uniqueNumber: { type: String, required: true, unique: true },
   
   pin: { type: String, required: true },
-  picture: { type: String},
+  payslip: { type: String},
   
   name: { type: String, required: true },
   surname:{type: String, required:true},
