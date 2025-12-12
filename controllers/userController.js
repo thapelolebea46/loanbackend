@@ -17,7 +17,7 @@ exports.register = async (req, res) => {
       status,
       name,
       pin: hashedPin,
-      picture: req.file ? req.file.path : null
+      payslip: req.file ? req.file.path : null
     });
 
     res.json({ msg: "User created", newUser });
